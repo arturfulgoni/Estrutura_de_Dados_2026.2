@@ -1,0 +1,22 @@
+> HASH Curitiba
+Curitiba -> posicao 11
+> HASH Maringa
+Maringa -> posicao 11
+> HASH Osasco
+Osasco -> posicao 11
+> REGIOES
+3 regioes
+Regiao 1: Campinas Goiania Osasco Ribeirao_Preto Uberlandia
+Regiao 2: Curitiba Florianopolis Londrina Maringa Porto_Alegre
+Regiao 3: Manaus
+> VIZINHOS Manaus
+> ALCANCE Manaus
+
+> ROTA Manaus Curitiba
+SEM ROTA
+> ROTA Uberlandia Osasco
+Uberlandia -> Ribeirao_Preto -> Campinas -> Osasco (320 km)
+> ROTA Osasco Uberlandia
+Osasco -> Campinas -> Ribeirao_Preto -> Uberlandia (320 km)
+> ROTA Uberlandia Uberlandia
+Uberlandia (0 km)

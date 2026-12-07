@@ -1,0 +1,35 @@
+CIDADE Uberlandia
+CIDADE Porto_Alegre
+CIDADE Osasco
+CIDADE Manaus
+CIDADE Curitiba
+CIDADE Goiania
+CIDADE Maringa
+CIDADE Campinas
+CIDADE Florianopolis
+CIDADE Ribeirao_Preto
+CIDADE Londrina
+HASH Curitiba
+HASH Maringa
+HASH Osasco
+ESTRADA Porto_Alegre Florianopolis 470
+ESTRADA Florianopolis Curitiba 300
+ESTRADA Curitiba Londrina 380
+ESTRADA Londrina Maringa 100
+ESTRADA Maringa Curitiba 420
+ESTRADA Uberlandia Goiania 500
+ESTRADA Uberlandia Osasco 580
+ESTRADA Uberlandia Campinas 400
+ESTRADA Uberlandia Ribeirao_Preto 100
+ESTRADA Ribeirao_Preto Campinas 120
+ESTRADA Campinas Goiania 110
+ESTRADA Goiania Osasco 80
+ESTRADA Campinas Osasco 100
+REGIOES
+VIZINHOS Manaus
+ALCANCE Manaus
+ROTA Manaus Curitiba
+ROTA Uberlandia Osasco
+ROTA Osasco Uberlandia
+ROTA Uberlandia Uberlandia
+FIM

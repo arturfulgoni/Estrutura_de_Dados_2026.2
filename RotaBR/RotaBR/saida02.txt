@@ -1,0 +1,17 @@
+ERRO: cidade Uberlandia ja cadastrada
+> VIZINHOS Uberlandia
+Araguari 35
+Uberaba 105
+ERRO: estrada para a mesma cidade
+ERRO: distancia invalida
+ERRO: distancia invalida
+ERRO: formato de comando invalido
+> HASH Uberlandia
+Uberlandia -> posicao 36
+> ALCANCE Uberlandia
+Araguari BH Uberaba
+> ROTA Uberlandia BH
+Uberlandia -> Uberaba -> BH (605 km)
+> ROTA Uberlandia Goiania
+ERRO: cidade Goiania nao encontrada
+ERRO: limite maximo de cidades atingido
